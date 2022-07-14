@@ -1,1 +1,1 @@
-Welcome to the react-collect wiki!
+This is real sidebar
